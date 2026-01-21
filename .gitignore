@@ -2,3 +2,5 @@
 /.idea/
 /vendor/
 /debian/cargo_home/
+/.direnv/
+/result
